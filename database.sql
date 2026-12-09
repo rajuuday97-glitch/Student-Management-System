@@ -1,6 +1,6 @@
-CREATE DATABASE IF NOT EXISTS student_db;
+CREATE DATABASE IF NOT EXISTS student_management;
 
-USE student_db;
+USE student_management;
 
 CREATE TABLE IF NOT EXISTS students (
     id INT AUTO_INCREMENT PRIMARY KEY,
